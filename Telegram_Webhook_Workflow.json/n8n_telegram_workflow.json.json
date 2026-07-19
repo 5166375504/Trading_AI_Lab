@@ -1,0 +1,71 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "chatId": "8754261464",
+        "text": "¡Lógica Matemática reportándose en vivo desde n8n! 🚀🤖",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -128,
+        -64
+      ],
+      "id": "4e2029cb-0f61-46b4-a05a-be02576077d7",
+      "name": "Send a text message",
+      "webhookId": "eab9ec74-7064-43e7-9a68-6d47654d6d6d",
+      "credentials": {
+        "telegramApi": {
+          "id": "WunKvPyg5FcWEVG9",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "operaciones",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -288,
+        -64
+      ],
+      "id": "831d0186-3ee6-4480-8430-da4cfe0efd66",
+      "name": "Webhook",
+      "webhookId": "dbf19e23-12b0-45f9-9e38-ac53ea3aa7e7"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "6c8355f5-325a-4217-9dc0-99acb8ed1ffd",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "d9e9ee6bf84b45ad1ed6a8b65c466cb6a03734732f6965afebbe68e9edbe484c"
+  },
+  "nodeGroups": [],
+  "id": "gtYTc4YKQdk5QBWx",
+  "tags": []
+}
